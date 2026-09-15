@@ -5,9 +5,9 @@ const prisma = new PrismaClient();
 export const prismaConnect = async() => {
     try {
         await prisma.$connect();
-        console.log('Connected to the database');
+        console.log('DB conectado com sucesso');
     } catch (error) {
-        console.error('Error connecting to the database:', error);
+        console.error('Erro ao conectar ao banco de dados:', error);
     }
 }
 
